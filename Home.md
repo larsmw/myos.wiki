@@ -1,0 +1,2 @@
+Welcome to the myos wiki!
+Myos is intended as a journey of learning about operating system design and implementation. The idea is to implement and document the parts that are required to make up a working operating system for an intel x86 compatible platform.
